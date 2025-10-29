@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "csv-schema-reader": {
+      "command": "/usr/bin/python3",
+      "args": ["/Users/istale/Documents/isprogram/test_mcp/csv_schema_reader_mcp.py"],
+      "disabled": false,
+      "autoApprove": []
+    },
+    "csv-schema-reader_final_mcp": {
+      "command": "/usr/bin/python3",
+      "args": ["/Users/istale/Documents/isprogram/test_mcp/final_mcp_server.py"],
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
